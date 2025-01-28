@@ -3,4 +3,4 @@
 
 | **Banco** | **Linguagem** |
 | ------ | ------ |
-| SQL Server  | Vb.Net       |
+| SQL Server  | Visual Basic .NET  |
