@@ -1,3 +1,6 @@
 # Tecnologias utilizadas
 
-Vb.Net + SQL Server
+
+| **Banco** | **Linguagem** |
+| ------ | ------ |
+| SQL Server  | Vb.Net       |
